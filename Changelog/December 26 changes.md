@@ -6,3 +6,4 @@ Added the following 1.0 components (1st Dec)
 3. Checkbox
 4. Radio
 5. Switch
+6. Input field
