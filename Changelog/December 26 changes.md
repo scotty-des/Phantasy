@@ -12,7 +12,8 @@
 **Added and updated the follow 1.0 components (4th Dec)**
 
 Newly added 
-1. Popover
+1. Popover (atomic structure)
+2. Popover Menu (exmaple component) 
 
 Updated
 1. Input field (code layer added)
